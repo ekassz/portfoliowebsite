@@ -10,7 +10,8 @@ function Type() {
           "Data Scientist",
           "UI/UX Designer",
           "Social Justice Advocate",
-          "Data Analyst"
+          "Researcher",
+          "Tech for Social Good Enthusiast"
         ],
         autoStart: true,
         loop: true,

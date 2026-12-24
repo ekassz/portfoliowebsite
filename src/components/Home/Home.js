@@ -25,8 +25,8 @@ function Home() {
               <span className="wave" role="img" aria-labelledby="wave">👋🏻</span>
               </h1>
               <h1 className="heading-name">
-                Designing tech for
-                <strong className="main-name"> social change.</strong>
+                Using tech for
+                <strong className="main-name"> social good.</strong>
                 </h1>
                 <div className="typewriter-wrapper">
                   <Type />

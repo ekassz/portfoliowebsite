@@ -8,24 +8,28 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone, I am <span className="purple">Emili Robles </span>
-            from <span className="purple"> Chicago, IL.</span>
+            Hi everyone, my name is <span className="purple">Emili Robles </span>
+            and I'm from <span className="purple"> Chicago, IL.</span>
             <br />
             <br />
-            I am a passionate advocate for equity, representation, and social change through technology,
-            driven by my experiences as a first-generation Latina in STEM. I strive to leverage data visualization, computing and 
-            UX design to be an advocate for underrepresented communities.
+            I've grown up in the city of Chicago my entire life and coming from a low-income background while also having the responsibility of being a first-generation student, there's been a lot of struggles that I've faced without knowing what resources could've been available to me. 
+            I knew I had to make a change by getting my Bachelor's degree and getting a good job to help support my family but throughout this journey, I joined clubs, non-profit orgranizations, and research labs that made me
+            realize that I wanted to expand outside of my own personal goals in succeeding in the tech sector but also helping use technology for good. 
             <br />
             <br />
-            I recently concluded my time at Starbucks Technology, where I worked on their backend systems to maintain order fulfillment and delivery. 
-            I got to work on a variety of projects, including helping test and release a customer loyalty tier system to allow customers to earn rewards and perks for their purchases. I mainly focused on fixing bugs and improve the every day use of tools meant to help baristas prepare drinks more efficiently.
+            With how fast technology is advancing and how little regulation there is surrounding it, I want to be able to learn and involve myself in projects that help teach the public
+            the dangers of technology and how to use it responsibly. Not only that, but I also strive to help minority communities that are being affected, whether it's through
+            government programs that are using AI to make decisions that affect their lives or through the use of technology in their daily lives.
             <br />
             <br />
-            I am now a student in the MS DSPP program at Georgetown University, where I am learning how to use data science to inform public policy and social change. I am also a Tech Policy Fellow, where I currently work as a research assistant for the Better Government Lab.
+            I also love learning about the outside affects from technology and seeing how policy plays a role in the process by understanding how our society is under our current government.
+            I've been trying to learn more about this by being a data reporter analyst for the Decision Desk HQ, a non-profit organization that helps provide accurate election results to the 
+            public and also helps educate the public on how to understand election results and how to read them.
             <br />
             <br />
-            In my free time, I love to do volunteer work, play pokemon, and explore new places. I'm always eager to involve myself in projects that align with my values and interests!
-          </p>
+            Realistically, I could have stayed in my comfort zone and climbed the corporate ladder, but by placing myself to get my M.S. in Data Science for Public Policy, I truly hope
+            to be able to learn about how I can use my technical skills at a civic tech institution or a tech for social good oriented organization to help make a change in the world.
+            </p>
 
           <p style={{ color: "rgb(155 126 172)" }}>
             "Be the change for your community"{" "}
