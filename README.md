@@ -30,13 +30,20 @@ This project was built using these technologies.
 
 Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
 
-## 🛠 Installation and Setup Instructions
+## 🛠 Installation and Setup Instructions in Powershell
 
-1. Installation: `npm install`
+1. Install [Node.js](https://nodejs.org/en/download)
+    - Check if it installed correctly by: `node --version`
 
-2. In the project directory, you can run: `npm start`
+2. Type `npm install`
 
-**Note: If `npm install` doesn't work at first, even though you have node.js installed, it's because it's blocked and you need to allow your PowerShell to run this by first running: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`. Alternatively, you could also run `npm.cmd install` instead.**
+3. In the project directory, you can run: `npm start`
+
+*Note:*
+
+*If `npm install` doesn't work at first, even though you have node.js installed, it's because it's blocked and you need to allow your PowerShell to run this by first running: `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`*
+
+*Alternatively, you could also run `npm.cmd install` instead.*
 
 Runs the app in the development mode.\
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
